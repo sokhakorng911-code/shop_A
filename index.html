@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Skeleton</title>
+  </head>
+  <body>
+    <div class="card">
+      <div class="card-image skeleton">
+        <img
+          src="https://static.wixstatic.com/media/3552c5_aa103374544841c49180d3d227e249ad~mv2.webp/v1/fill/w_756,h_566,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/1_TuiIJ6ZTmiorPwSNYU_9qg.webp"
+          alt=""
+        />
+      </div>
+      <a href="#" class="card-title skeleton"> Card title here </a>
+      <p class="card-decription skeleton">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo sed
+        quam quasi omnis. Voluptatibus est rem numquam amet libero. Asperiores
+        labore eligendi ea id facilis odit ab exercitationem velit porro.
+      </p>
+    </div>
+    <div class="card">
+      <div class="card-image skeleton">
+        <img
+          src="https://i.pinimg.com/1200x/95/50/2b/95502b9dd555f9a697fb5ba8fb183426.jpg"
+          alt=""
+        />
+      </div>
+      <a href="#" class="card-title skeleton"> Card title here </a>
+      <p class="card-decription skeleton">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo sed
+        quam quasi omnis. Voluptatibus est rem numquam amet libero. Asperiores
+        labore eligendi ea id facilis odit ab exercitationem velit porro.
+      </p>
+    </div>
+    <script>
+      const allSkeleton = document.querySelectorAll(".skeleton");
+      window.addEventListener("load", function () {
+        allSkeleton.forEach((item) => {
+          item.classList.remove("skeleton");
+        });
+      });
+    </script>
+  </body>
+</html>
